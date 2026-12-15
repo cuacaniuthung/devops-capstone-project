@@ -7,7 +7,7 @@ spec:
     - name: source
   params:
     - name: image
-      default: python:3.9-slim
+      default: python:3.12-slim
   steps:
     - name: lint
       image: $(params.image)
@@ -27,7 +27,7 @@ spec:
     - name: source
   params:
     - name: image
-      default: python:3.9-slim
+      default: python:3.12-slim
   steps:
     - name: test
       image: $(params.image)
@@ -36,7 +36,7 @@ spec:
         #!/bin/sh
         set -e
         pip install --no-cache-dir -r requirements.txt
-        nosetests
+        nosetests tests/test_models.py tests/test_routes.py
 ---
 apiVersion: tekton.dev/v1beta1
 kind: Task
