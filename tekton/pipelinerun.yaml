@@ -1,0 +1,23 @@
+apiVersion: tekton.dev/v1beta1
+kind: PipelineRun
+metadata:
+  name: cd-pipeline-run-1
+spec:
+  pipelineRef:
+    name: cd-pipeline
+  workspaces:
+    - name: pipeline-workspace
+      volumeClaimTemplate:
+        spec:
+          accessModes:
+            - ReadWriteOnce
+          resources:
+            requests:
+              storage: 1Gi
+  params:
+    - name: repo-url
+      value: https://github.com/cuacaniuthung/devops-capstone-project.git
+    - name: branch
+      value: main
+    - name: build-image
+      value: image-registry.openshift-image-registry.svc:5000/$SN_ICR_NAMESPACE/accounts:1

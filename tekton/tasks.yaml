@@ -1,0 +1,62 @@
+apiVersion: tekton.dev/v1beta1
+kind: Task
+metadata:
+  name: flake8
+spec:
+  workspaces:
+    - name: source
+  params:
+    - name: image
+      default: python:3.9-slim
+  steps:
+    - name: lint
+      image: $(params.image)
+      workingDir: $(workspaces.source.path)
+      script: |
+        #!/bin/sh
+        set -e
+        pip install --no-cache-dir flake8
+        flake8 service tests --count --max-complexity=10 --max-line-length=127 --statistics
+---
+apiVersion: tekton.dev/v1beta1
+kind: Task
+metadata:
+  name: nose
+spec:
+  workspaces:
+    - name: source
+  params:
+    - name: image
+      default: python:3.9-slim
+  steps:
+    - name: test
+      image: $(params.image)
+      workingDir: $(workspaces.source.path)
+      script: |
+        #!/bin/sh
+        set -e
+        pip install --no-cache-dir -r requirements.txt
+        nosetests
+---
+apiVersion: tekton.dev/v1beta1
+kind: Task
+metadata:
+  name: deploy-image
+spec:
+  workspaces:
+    - name: source
+  params:
+    - name: image-name
+      type: string
+    - name: manifest-dir
+      default: deploy
+  steps:
+    - name: deploy
+      image: bitnami/kubectl:latest
+      workingDir: $(workspaces.source.path)
+      script: |
+        #!/bin/sh
+        set -e
+        sed -i "s|image: .*|image: $(params.image-name)|g" $(params.manifest-dir)/deployment.yaml
+        kubectl apply -f $(params.manifest-dir)/
+        kubectl rollout status deployment/accounts --timeout=120s
