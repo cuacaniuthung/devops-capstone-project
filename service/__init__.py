@@ -11,7 +11,7 @@ app = Flask(__name__)
 app.config.from_object(config)
 
 # Configure security headers and CORS policies
-talisman = Talisman(app)
+talisman = Talisman(app, force_https=app.config["FORCE_HTTPS"])
 CORS(app)
 
 db.init_app(app)
