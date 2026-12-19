@@ -1,0 +1,340 @@
+[clone : git-clone] Cloning into '/workspace/source'...
+
+[lint : lint] Collecting flake8
+[lint : lint]   Downloading flake8-7.5.0-py2.py3-none-any.whl.metadata (3.8 kB)
+[lint : lint] Collecting mccabe<0.8.0,>=0.7.0 (from flake8)
+[lint : lint]   Downloading mccabe-0.7.0-py2.py3-none-any.whl.metadata (5.0 kB)
+[lint : lint] Collecting pycodestyle<2.16.0,>=2.15.0 (from flake8)
+[lint : lint]   Downloading pycodestyle-2.15.0-py2.py3-none-any.whl.metadata (4.5 kB)
+[lint : lint] Collecting pyflakes<4.2.0,>=4.1.0 (from flake8)
+[lint : lint]   Downloading pyflakes-4.1.0-py2.py3-none-any.whl.metadata (3.7 kB)
+[lint : lint] Downloading flake8-7.5.0-py2.py3-none-any.whl (57 kB)
+[lint : lint] Downloading mccabe-0.7.0-py2.py3-none-any.whl (7.3 kB)
+[lint : lint] Downloading pycodestyle-2.15.0-py2.py3-none-any.whl (31 kB)
+[lint : lint] Downloading pyflakes-4.1.0-py2.py3-none-any.whl (66 kB)
+[lint : lint] Installing collected packages: pyflakes, pycodestyle, mccabe, flake8
+[lint : lint] Successfully installed flake8-7.5.0 mccabe-0.7.0 pycodestyle-2.15.0 pyflakes-4.1.0
+[lint : lint] WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+[lint : lint] 
+[lint : lint] [notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[lint : lint] [notice] To update, run: pip install --upgrade pip
+[lint : lint] 0
+
+[tests : test] Collecting Flask==3.1.0 (from -r requirements.txt (line 1))
+[tests : test]   Downloading flask-3.1.0-py3-none-any.whl.metadata (2.7 kB)
+[tests : test] Collecting Flask-SQLAlchemy==3.1.1 (from -r requirements.txt (line 2))
+[tests : test]   Downloading flask_sqlalchemy-3.1.1-py3-none-any.whl.metadata (3.4 kB)
+[tests : test] Collecting Flask-Talisman==1.1.0 (from -r requirements.txt (line 3))
+[tests : test]   Downloading flask_talisman-1.1.0-py2.py3-none-any.whl.metadata (18 kB)
+[tests : test] Collecting Flask-Cors==5.0.0 (from -r requirements.txt (line 4))
+[tests : test]   Downloading Flask_Cors-5.0.0-py2.py3-none-any.whl.metadata (5.5 kB)
+[tests : test] Collecting SQLAlchemy==2.0.36 (from -r requirements.txt (line 5))
+[tests : test]   Downloading SQLAlchemy-2.0.36-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (9.7 kB)
+[tests : test] Collecting gunicorn==23.0.0 (from -r requirements.txt (line 6))
+[tests : test]   Downloading gunicorn-23.0.0-py3-none-any.whl.metadata (4.4 kB)
+[tests : test] Collecting python-dotenv==1.0.1 (from -r requirements.txt (line 7))
+[tests : test]   Downloading python_dotenv-1.0.1-py3-none-any.whl.metadata (23 kB)
+[tests : test] Collecting pynose==1.5.6 (from -r requirements.txt (line 10))
+[tests : test]   Downloading pynose-1.5.6-py3-none-any.whl.metadata (19 kB)
+[tests : test] Collecting pinocchio==0.4.3 (from -r requirements.txt (line 11))
+[tests : test]   Downloading pinocchio-0.4.3-py3-none-any.whl.metadata (975 bytes)
+[tests : test] Collecting coverage==7.6.10 (from -r requirements.txt (line 12))
+[tests : test]   Downloading coverage-7.6.10-cp312-cp312-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (8.2 kB)
+[tests : test] Collecting factory-boy==3.3.1 (from -r requirements.txt (line 13))
+[tests : test]   Downloading factory_boy-3.3.1-py2.py3-none-any.whl.metadata (15 kB)
+[tests : test] Collecting pytest==8.3.4 (from -r requirements.txt (line 14))
+[tests : test]   Downloading pytest-8.3.4-py3-none-any.whl.metadata (7.5 kB)
+[tests : test] Collecting flake8==7.1.1 (from -r requirements.txt (line 15))
+[tests : test]   Downloading flake8-7.1.1-py2.py3-none-any.whl.metadata (3.8 kB)
+[tests : test] Collecting pylint==3.3.3 (from -r requirements.txt (line 16))
+[tests : test]   Downloading pylint-3.3.3-py3-none-any.whl.metadata (12 kB)
+[tests : test] Collecting Werkzeug>=3.1 (from Flask==3.1.0->-r requirements.txt (line 1))
+[tests : test]   Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+[tests : test] Collecting Jinja2>=3.1.2 (from Flask==3.1.0->-r requirements.txt (line 1))
+[tests : test]   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+[tests : test] Collecting itsdangerous>=2.2 (from Flask==3.1.0->-r requirements.txt (line 1))
+[tests : test]   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+[tests : test] Collecting click>=8.1.3 (from Flask==3.1.0->-r requirements.txt (line 1))
+[tests : test]   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+[tests : test] Collecting blinker>=1.9 (from Flask==3.1.0->-r requirements.txt (line 1))
+[tests : test]   Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+[tests : test] Collecting typing-extensions>=4.6.0 (from SQLAlchemy==2.0.36->-r requirements.txt (line 5))
+[tests : test]   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+[tests : test] Collecting greenlet!=0.4.17 (from SQLAlchemy==2.0.36->-r requirements.txt (line 5))
+[tests : test]   Downloading greenlet-3.5.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+[tests : test] Collecting packaging (from gunicorn==23.0.0->-r requirements.txt (line 6))
+[tests : test]   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+[tests : test] Collecting colorama (from pinocchio==0.4.3->-r requirements.txt (line 11))
+[tests : test]   Downloading colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+[tests : test] Collecting Faker>=0.7.0 (from factory-boy==3.3.1->-r requirements.txt (line 13))
+[tests : test]   Downloading faker-40.83.0-py3-none-any.whl.metadata (16 kB)
+[tests : test] Collecting iniconfig (from pytest==8.3.4->-r requirements.txt (line 14))
+[tests : test]   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+[tests : test] Collecting pluggy<2,>=1.5 (from pytest==8.3.4->-r requirements.txt (line 14))
+[tests : test]   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+[tests : test] Collecting mccabe<0.8.0,>=0.7.0 (from flake8==7.1.1->-r requirements.txt (line 15))
+[tests : test]   Downloading mccabe-0.7.0-py2.py3-none-any.whl.metadata (5.0 kB)
+[tests : test] Collecting pycodestyle<2.13.0,>=2.12.0 (from flake8==7.1.1->-r requirements.txt (line 15))
+[tests : test]   Downloading pycodestyle-2.12.1-py2.py3-none-any.whl.metadata (4.5 kB)
+[tests : test] Collecting pyflakes<3.3.0,>=3.2.0 (from flake8==7.1.1->-r requirements.txt (line 15))
+[tests : test]   Downloading pyflakes-3.2.0-py2.py3-none-any.whl.metadata (3.5 kB)
+[tests : test] Collecting dill>=0.3.6 (from pylint==3.3.3->-r requirements.txt (line 16))
+[tests : test]   Downloading dill-0.4.1-py3-none-any.whl.metadata (10 kB)
+[tests : test] Collecting platformdirs>=2.2.0 (from pylint==3.3.3->-r requirements.txt (line 16))
+[tests : test]   Downloading platformdirs-4.16.0-py3-none-any.whl.metadata (5.7 kB)
+[tests : test] Collecting astroid<=3.4.0-dev0,>=3.3.8 (from pylint==3.3.3->-r requirements.txt (line 16))
+[tests : test]   Downloading astroid-3.3.11-py3-none-any.whl.metadata (4.4 kB)
+[tests : test] Collecting isort!=5.13.0,<6,>=4.2.5 (from pylint==3.3.3->-r requirements.txt (line 16))
+[tests : test]   Downloading isort-5.13.2-py3-none-any.whl.metadata (12 kB)
+[tests : test] Collecting tomlkit>=0.10.1 (from pylint==3.3.3->-r requirements.txt (line 16))
+[tests : test]   Downloading tomlkit-0.15.3-py3-none-any.whl.metadata (3.4 kB)
+[tests : test] Collecting MarkupSafe>=2.0 (from Jinja2>=3.1.2->Flask==3.1.0->-r requirements.txt (line 1))
+[tests : test]   Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+[tests : test] Downloading flask-3.1.0-py3-none-any.whl (102 kB)
+[tests : test] Downloading flask_sqlalchemy-3.1.1-py3-none-any.whl (25 kB)
+[tests : test] Downloading flask_talisman-1.1.0-py2.py3-none-any.whl (18 kB)
+[tests : test] Downloading Flask_Cors-5.0.0-py2.py3-none-any.whl (14 kB)
+[tests : test] Downloading SQLAlchemy-2.0.36-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.2 MB)
+[tests : test]    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.2/3.2 MB 270.4 MB/s eta 0:00:00
+[tests : test] Downloading gunicorn-23.0.0-py3-none-any.whl (85 kB)
+[tests : test] Downloading python_dotenv-1.0.1-py3-none-any.whl (19 kB)
+[tests : test] Downloading pynose-1.5.6-py3-none-any.whl (130 kB)
+[tests : test] Downloading pinocchio-0.4.3-py3-none-any.whl (12 kB)
+[tests : test] Downloading coverage-7.6.10-cp312-cp312-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl (240 kB)
+[tests : test] Downloading factory_boy-3.3.1-py2.py3-none-any.whl (36 kB)
+[tests : test] Downloading pytest-8.3.4-py3-none-any.whl (343 kB)
+[tests : test] Downloading flake8-7.1.1-py2.py3-none-any.whl (57 kB)
+[tests : test] Downloading pylint-3.3.3-py3-none-any.whl (521 kB)
+[tests : test] Downloading astroid-3.3.11-py3-none-any.whl (275 kB)
+[tests : test] Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+[tests : test] Downloading click-8.5.1-py3-none-any.whl (126 kB)
+[tests : test] Downloading dill-0.4.1-py3-none-any.whl (120 kB)
+[tests : test] Downloading faker-40.83.0-py3-none-any.whl (2.1 MB)
+[tests : test]    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 220.0 MB/s eta 0:00:00
+[tests : test] Downloading greenlet-3.5.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (621 kB)
+[tests : test]    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 621.4/621.4 kB 271.3 MB/s eta 0:00:00
+[tests : test] Downloading isort-5.13.2-py3-none-any.whl (92 kB)
+[tests : test] Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+[tests : test] Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+[tests : test] Downloading mccabe-0.7.0-py2.py3-none-any.whl (7.3 kB)
+[tests : test] Downloading platformdirs-4.16.0-py3-none-any.whl (95 kB)
+[tests : test] Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+[tests : test] Downloading pycodestyle-2.12.1-py2.py3-none-any.whl (31 kB)
+[tests : test] Downloading pyflakes-3.2.0-py2.py3-none-any.whl (62 kB)
+[tests : test] Downloading tomlkit-0.15.3-py3-none-any.whl (55 kB)
+[tests : test] Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+[tests : test] Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+[tests : test] Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+[tests : test] Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+[tests : test] Downloading packaging-26.4-py3-none-any.whl (140 kB)
+[tests : test] Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+[tests : test] Installing collected packages: Flask-Talisman, typing-extensions, tomlkit, python-dotenv, pynose, pyflakes, pycodestyle, pluggy, platformdirs, packaging, mccabe, MarkupSafe, itsdangerous, isort, iniconfig, greenlet, Faker, dill, coverage, colorama, click, blinker, astroid, Werkzeug, SQLAlchemy, pytest, pylint, pinocchio, Jinja2, gunicorn, flake8, factory-boy, Flask, Flask-SQLAlchemy, Flask-Cors
+[tests : test] Successfully installed Faker-40.83.0 Flask-3.1.0 Flask-Cors-5.0.0 Flask-SQLAlchemy-3.1.1 Flask-Talisman-1.1.0 Jinja2-3.1.6 MarkupSafe-3.0.4 SQLAlchemy-2.0.36 Werkzeug-3.1.9 astroid-3.3.11 blinker-1.9.0 click-8.5.1 colorama-0.4.6 coverage-7.6.10 dill-0.4.1 factory-boy-3.3.1 flake8-7.1.1 greenlet-3.5.6 gunicorn-23.0.0 iniconfig-2.3.1 isort-5.13.2 itsdangerous-2.2.0 mccabe-0.7.0 packaging-26.4 pinocchio-0.4.3 platformdirs-4.16.0 pluggy-1.7.0 pycodestyle-2.12.1 pyflakes-3.2.0 pylint-3.3.3 pynose-1.5.6 pytest-8.3.4 python-dotenv-1.0.1 tomlkit-0.15.3 typing-extensions-4.16.0
+[tests : test] WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+[tests : test] 
+[tests : test] [notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[tests : test] [notice] To update, run: pip install --upgrade pip
+[tests : test] /usr/local/lib/python3.12/site-packages/nose/plugins/manager.py:368: RuntimeWarning: Unable to load plugin EntryPoint(name='figleaf-sections', value='pinocchio.figleaf_sections:FigleafSections', group='nose.plugins'): No module named 'pkg_resources'
+[tests : test]   warn("Unable to load plugin %s: %s" % (ep, e),
+[tests : test] 
+[tests : test] Test cases for Account Model.
+[tests : test] [1;32m- It should persist an Account to the database.[1;0m
+[tests : test] [1;32m- It should create an Account and assert its fields.[1;0m
+[tests : test] [1;32m- It should delete an Account from the database.[1;0m
+[tests : test] [1;32m- It should raise DataValidationError on bad input.[1;0m
+[tests : test] [1;32m- It should find Accounts matching a given name.[1;0m
+[tests : test] [1;32m- It should read an Account by ID.[1;0m
+[tests : test] [1;32m- It should serialize and deserialize an Account.[1;0m
+[tests : test] [1;32m- It should update an existing Account.[1;0m
+[tests : test] 
+[tests : test] Account Service Tests.
+[tests : test] [1;32m- It should not create an Account with incomplete data.[1;0m
+[tests : test] [1;32m- It should return a CORS header.[1;0m
+[tests : test] [1;32m- It should create a new Account.[1;0m
+[tests : test] [1;32m- It should delete an Account.[1;0m
+[tests : test] [1;32m- It should read a single Account.[1;0m
+[tests : test] [1;32m- It should get a list of Accounts.[1;0m
+[tests : test] [1;32m- It should not read an Account that is not found.[1;0m
+[tests : test] [1;32m- It should be healthy on /health.[1;0m
+[tests : test] [1;32m- It should return service metadata on /.[1;0m
+[tests : test] [1;32m- It should not allow an illegal method call.[1;0m
+[tests : test] [1;32m- It should return security headers from Flask-Talisman.[1;0m
+[tests : test] [2026-12-19 19:39:37,638] ERROR in routes: Invalid Content-Type: text/html
+[tests : test] [1;32m- It should not create an Account when sending wrong media type.[1;0m
+[tests : test] [1;32m- It should update an existing Account.[1;0m
+[tests : test] [1;32m- It should return 404 when updating a nonexistent Account.[1;0m
+[tests : test] 
+[tests : test] Name                               Stmts   Miss  Cover   Missing
+[tests : test] ----------------------------------------------------------------
+[tests : test] service/__init__.py                   20      3    85%   25-27
+[tests : test] service/common/__init__.py             0      0   100%
+[tests : test] service/common/error_handlers.py      24      2    92%   30, 58
+[tests : test] service/common/status.py               8      0   100%
+[tests : test] service/config.py                      8      0   100%
+[tests : test] service/models.py                     58      1    98%   71
+[tests : test] service/routes.py                     58      2    97%   12-13
+[tests : test] ----------------------------------------------------------------
+[tests : test] TOTAL                                176      8    95%
+[tests : test] ----------------------------------------
+[tests : test] Ran 22 tests in 0.596s
+[tests : test] 
+[tests : test] OK
+[tests : test] 
+
+[build-push : build-and-push] STEP 1/9: FROM python:3.12-slim
+[build-push : build-and-push] Resolved "python" as an alias (/usr/share/containers/registries.conf.d/000-shortnames.conf)
+[build-push : build-and-push] Trying to pull docker.io/library/python:3.12-slim...
+[build-push : build-and-push] Getting image source signatures
+[build-push : build-and-push] Copying blob sha256:7e491ac8ab84d7386bdafa69ec97ad3503f4e0f958386f3b4174afb4d3ed9158
+[build-push : build-and-push] Copying blob sha256:a60f705b6f2be224b2b7e953f0ca53465e9738ff1e549a65b77864c3252bdfcd
+[build-push : build-and-push] Copying blob sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a4bd711b40f37a13b
+[build-push : build-and-push] Copying blob sha256:00bfd61f23e6dc859d54b11457108667a7c8e9714bb6d694d7b09b95d9da4964
+[build-push : build-and-push] Copying config sha256:723f5e668f1236dad0dddf33cafd94cf6761ae91d42885cc04213133fb41d6d9
+[build-push : build-and-push] Writing manifest to image destination
+[build-push : build-and-push] STEP 2/9: WORKDIR /app
+[build-push : build-and-push] STEP 3/9: COPY requirements.txt .
+[build-push : build-and-push] STEP 4/9: RUN pip install --no-cache-dir -r requirements.txt
+[build-push : build-and-push] Collecting Flask==3.1.0 (from -r requirements.txt (line 1))
+[build-push : build-and-push]   Downloading flask-3.1.0-py3-none-any.whl.metadata (2.7 kB)
+[build-push : build-and-push] Collecting Flask-SQLAlchemy==3.1.1 (from -r requirements.txt (line 2))
+[build-push : build-and-push]   Downloading flask_sqlalchemy-3.1.1-py3-none-any.whl.metadata (3.4 kB)
+[build-push : build-and-push] Collecting Flask-Talisman==1.1.0 (from -r requirements.txt (line 3))
+[build-push : build-and-push]   Downloading flask_talisman-1.1.0-py2.py3-none-any.whl.metadata (18 kB)
+[build-push : build-and-push] Collecting Flask-Cors==5.0.0 (from -r requirements.txt (line 4))
+[build-push : build-and-push]   Downloading Flask_Cors-5.0.0-py2.py3-none-any.whl.metadata (5.5 kB)
+[build-push : build-and-push] Collecting SQLAlchemy==2.0.36 (from -r requirements.txt (line 5))
+[build-push : build-and-push]   Downloading SQLAlchemy-2.0.36-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (9.7 kB)
+[build-push : build-and-push] Collecting gunicorn==23.0.0 (from -r requirements.txt (line 6))
+[build-push : build-and-push]   Downloading gunicorn-23.0.0-py3-none-any.whl.metadata (4.4 kB)
+[build-push : build-and-push] Collecting python-dotenv==1.0.1 (from -r requirements.txt (line 7))
+[build-push : build-and-push]   Downloading python_dotenv-1.0.1-py3-none-any.whl.metadata (23 kB)
+[build-push : build-and-push] Collecting pynose==1.5.6 (from -r requirements.txt (line 10))
+[build-push : build-and-push]   Downloading pynose-1.5.6-py3-none-any.whl.metadata (19 kB)
+[build-push : build-and-push] Collecting pinocchio==0.4.3 (from -r requirements.txt (line 11))
+[build-push : build-and-push]   Downloading pinocchio-0.4.3-py3-none-any.whl.metadata (975 bytes)
+[build-push : build-and-push] Collecting coverage==7.6.10 (from -r requirements.txt (line 12))
+[build-push : build-and-push]   Downloading coverage-7.6.10-cp312-cp312-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (8.2 kB)
+[build-push : build-and-push] Collecting factory-boy==3.3.1 (from -r requirements.txt (line 13))
+[build-push : build-and-push]   Downloading factory_boy-3.3.1-py2.py3-none-any.whl.metadata (15 kB)
+[build-push : build-and-push] Collecting pytest==8.3.4 (from -r requirements.txt (line 14))
+[build-push : build-and-push]   Downloading pytest-8.3.4-py3-none-any.whl.metadata (7.5 kB)
+[build-push : build-and-push] Collecting flake8==7.1.1 (from -r requirements.txt (line 15))
+[build-push : build-and-push]   Downloading flake8-7.1.1-py2.py3-none-any.whl.metadata (3.8 kB)
+[build-push : build-and-push] Collecting pylint==3.3.3 (from -r requirements.txt (line 16))
+[build-push : build-and-push]   Downloading pylint-3.3.3-py3-none-any.whl.metadata (12 kB)
+[build-push : build-and-push] Collecting Werkzeug>=3.1 (from Flask==3.1.0->-r requirements.txt (line 1))
+[build-push : build-and-push]   Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+[build-push : build-and-push] Collecting Jinja2>=3.1.2 (from Flask==3.1.0->-r requirements.txt (line 1))
+[build-push : build-and-push]   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+[build-push : build-and-push] Collecting itsdangerous>=2.2 (from Flask==3.1.0->-r requirements.txt (line 1))
+[build-push : build-and-push]   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+[build-push : build-and-push] Collecting click>=8.1.3 (from Flask==3.1.0->-r requirements.txt (line 1))
+[build-push : build-and-push]   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+[build-push : build-and-push] Collecting blinker>=1.9 (from Flask==3.1.0->-r requirements.txt (line 1))
+[build-push : build-and-push]   Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+[build-push : build-and-push] Collecting typing-extensions>=4.6.0 (from SQLAlchemy==2.0.36->-r requirements.txt (line 5))
+[build-push : build-and-push]   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+[build-push : build-and-push] Collecting greenlet!=0.4.17 (from SQLAlchemy==2.0.36->-r requirements.txt (line 5))
+[build-push : build-and-push]   Downloading greenlet-3.5.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+[build-push : build-and-push] Collecting packaging (from gunicorn==23.0.0->-r requirements.txt (line 6))
+[build-push : build-and-push]   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+[build-push : build-and-push] Collecting colorama (from pinocchio==0.4.3->-r requirements.txt (line 11))
+[build-push : build-and-push]   Downloading colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+[build-push : build-and-push] Collecting Faker>=0.7.0 (from factory-boy==3.3.1->-r requirements.txt (line 13))
+[build-push : build-and-push]   Downloading faker-40.83.0-py3-none-any.whl.metadata (16 kB)
+[build-push : build-and-push] Collecting iniconfig (from pytest==8.3.4->-r requirements.txt (line 14))
+[build-push : build-and-push]   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+[build-push : build-and-push] Collecting pluggy<2,>=1.5 (from pytest==8.3.4->-r requirements.txt (line 14))
+[build-push : build-and-push]   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+[build-push : build-and-push] Collecting mccabe<0.8.0,>=0.7.0 (from flake8==7.1.1->-r requirements.txt (line 15))
+[build-push : build-and-push]   Downloading mccabe-0.7.0-py2.py3-none-any.whl.metadata (5.0 kB)
+[build-push : build-and-push] Collecting pycodestyle<2.13.0,>=2.12.0 (from flake8==7.1.1->-r requirements.txt (line 15))
+[build-push : build-and-push]   Downloading pycodestyle-2.12.1-py2.py3-none-any.whl.metadata (4.5 kB)
+[build-push : build-and-push] Collecting pyflakes<3.3.0,>=3.2.0 (from flake8==7.1.1->-r requirements.txt (line 15))
+[build-push : build-and-push]   Downloading pyflakes-3.2.0-py2.py3-none-any.whl.metadata (3.5 kB)
+[build-push : build-and-push] Collecting dill>=0.3.6 (from pylint==3.3.3->-r requirements.txt (line 16))
+[build-push : build-and-push]   Downloading dill-0.4.1-py3-none-any.whl.metadata (10 kB)
+[build-push : build-and-push] Collecting platformdirs>=2.2.0 (from pylint==3.3.3->-r requirements.txt (line 16))
+[build-push : build-and-push]   Downloading platformdirs-4.16.0-py3-none-any.whl.metadata (5.7 kB)
+[build-push : build-and-push] Collecting astroid<=3.4.0-dev0,>=3.3.8 (from pylint==3.3.3->-r requirements.txt (line 16))
+[build-push : build-and-push]   Downloading astroid-3.3.11-py3-none-any.whl.metadata (4.4 kB)
+[build-push : build-and-push] Collecting isort!=5.13.0,<6,>=4.2.5 (from pylint==3.3.3->-r requirements.txt (line 16))
+[build-push : build-and-push]   Downloading isort-5.13.2-py3-none-any.whl.metadata (12 kB)
+[build-push : build-and-push] Collecting tomlkit>=0.10.1 (from pylint==3.3.3->-r requirements.txt (line 16))
+[build-push : build-and-push]   Downloading tomlkit-0.15.3-py3-none-any.whl.metadata (3.4 kB)
+[build-push : build-and-push] Collecting MarkupSafe>=2.0 (from Jinja2>=3.1.2->Flask==3.1.0->-r requirements.txt (line 1))
+[build-push : build-and-push]   Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+[build-push : build-and-push] Downloading flask-3.1.0-py3-none-any.whl (102 kB)
+[build-push : build-and-push] Downloading flask_sqlalchemy-3.1.1-py3-none-any.whl (25 kB)
+[build-push : build-and-push] Downloading flask_talisman-1.1.0-py2.py3-none-any.whl (18 kB)
+[build-push : build-and-push] Downloading Flask_Cors-5.0.0-py2.py3-none-any.whl (14 kB)
+[build-push : build-and-push] Downloading SQLAlchemy-2.0.36-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.2 MB)
+[build-push : build-and-push]    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.2/3.2 MB 211.8 MB/s eta 0:00:00
+[build-push : build-and-push] Downloading gunicorn-23.0.0-py3-none-any.whl (85 kB)
+[build-push : build-and-push] Downloading python_dotenv-1.0.1-py3-none-any.whl (19 kB)
+[build-push : build-and-push] Downloading pynose-1.5.6-py3-none-any.whl (130 kB)
+[build-push : build-and-push] Downloading pinocchio-0.4.3-py3-none-any.whl (12 kB)
+[build-push : build-and-push] Downloading coverage-7.6.10-cp312-cp312-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl (240 kB)
+[build-push : build-and-push] Downloading factory_boy-3.3.1-py2.py3-none-any.whl (36 kB)
+[build-push : build-and-push] Downloading pytest-8.3.4-py3-none-any.whl (343 kB)
+[build-push : build-and-push] Downloading flake8-7.1.1-py2.py3-none-any.whl (57 kB)
+[build-push : build-and-push] Downloading pylint-3.3.3-py3-none-any.whl (521 kB)
+[build-push : build-and-push] Downloading astroid-3.3.11-py3-none-any.whl (275 kB)
+[build-push : build-and-push] Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+[build-push : build-and-push] Downloading click-8.5.1-py3-none-any.whl (126 kB)
+[build-push : build-and-push] Downloading dill-0.4.1-py3-none-any.whl (120 kB)
+[build-push : build-and-push] Downloading faker-40.83.0-py3-none-any.whl (2.1 MB)
+[build-push : build-and-push]    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 390.6 MB/s eta 0:00:00
+[build-push : build-and-push] Downloading greenlet-3.5.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (621 kB)
+[build-push : build-and-push]    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 621.4/621.4 kB 255.9 MB/s eta 0:00:00
+[build-push : build-and-push] Downloading isort-5.13.2-py3-none-any.whl (92 kB)
+[build-push : build-and-push] Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+[build-push : build-and-push] Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+[build-push : build-and-push] Downloading mccabe-0.7.0-py2.py3-none-any.whl (7.3 kB)
+[build-push : build-and-push] Downloading platformdirs-4.16.0-py3-none-any.whl (95 kB)
+[build-push : build-and-push] Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+[build-push : build-and-push] Downloading pycodestyle-2.12.1-py2.py3-none-any.whl (31 kB)
+[build-push : build-and-push] Downloading pyflakes-3.2.0-py2.py3-none-any.whl (62 kB)
+[build-push : build-and-push] Downloading tomlkit-0.15.3-py3-none-any.whl (55 kB)
+[build-push : build-and-push] Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+[build-push : build-and-push] Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+[build-push : build-and-push] Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+[build-push : build-and-push] Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+[build-push : build-and-push] Downloading packaging-26.4-py3-none-any.whl (140 kB)
+[build-push : build-and-push] Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+[build-push : build-and-push] Installing collected packages: Flask-Talisman, typing-extensions, tomlkit, python-dotenv, pynose, pyflakes, pycodestyle, pluggy, platformdirs, packaging, mccabe, MarkupSafe, itsdangerous, isort, iniconfig, greenlet, Faker, dill, coverage, colorama, click, blinker, astroid, Werkzeug, SQLAlchemy, pytest, pylint, pinocchio, Jinja2, gunicorn, flake8, factory-boy, Flask, Flask-SQLAlchemy, Flask-Cors
+[build-push : build-and-push] Successfully installed Faker-40.83.0 Flask-3.1.0 Flask-Cors-5.0.0 Flask-SQLAlchemy-3.1.1 Flask-Talisman-1.1.0 Jinja2-3.1.6 MarkupSafe-3.0.4 SQLAlchemy-2.0.36 Werkzeug-3.1.9 astroid-3.3.11 blinker-1.9.0 click-8.5.1 colorama-0.4.6 coverage-7.6.10 dill-0.4.1 factory-boy-3.3.1 flake8-7.1.1 greenlet-3.5.6 gunicorn-23.0.0 iniconfig-2.3.1 isort-5.13.2 itsdangerous-2.2.0 mccabe-0.7.0 packaging-26.4 pinocchio-0.4.3 platformdirs-4.16.0 pluggy-1.7.0 pycodestyle-2.12.1 pyflakes-3.2.0 pylint-3.3.3 pynose-1.5.6 pytest-8.3.4 python-dotenv-1.0.1 tomlkit-0.15.3 typing-extensions-4.16.0
+[build-push : build-and-push] WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+[build-push : build-and-push] 
+[build-push : build-and-push] [notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[build-push : build-and-push] [notice] To update, run: pip install --upgrade pip
+[build-push : build-and-push] STEP 5/9: COPY service/ ./service/
+[build-push : build-and-push] STEP 6/9: RUN useradd --uid 1000 theia && chown -R theia:theia /app
+[build-push : build-and-push] STEP 7/9: USER theia
+[build-push : build-and-push] STEP 8/9: EXPOSE 8080
+[build-push : build-and-push] STEP 9/9: CMD ["gunicorn", "--bind=0.0.0.0:8080", "--log-level=info", "service:app"]
+[build-push : build-and-push] COMMIT ghcr.io/cuacaniuthung/accounts:1
+[build-push : build-and-push] Getting image source signatures
+[build-push : build-and-push] Copying blob sha256:5b11032656790007429937b1b817bd11c005fbae30d9dc7733e7fadbe47c8f92
+[build-push : build-and-push] Copying blob sha256:b6acbce72696d172637ac57a33944636932e891e6893a5e57b39112403c611a9
+[build-push : build-and-push] Copying blob sha256:73d1522365e9043532eca237c2fb0a75517baf98522504b948000c2766400eb5
+[build-push : build-and-push] Copying blob sha256:457314a949a5d884fa2e812da4471eae05455cec6119a15dce8b2bfe2e44b451
+[build-push : build-and-push] Copying blob sha256:9b17f41d5361f4a1dc4c4715a791240fe0f4f876412b63c8190e86eb50b2a57f
+[build-push : build-and-push] Copying config sha256:0584a0fc6e538f55c02bfed142788b6e0b6f5124a8b6fb2263ab899df06135f2
+[build-push : build-and-push] Writing manifest to image destination
+[build-push : build-and-push] --> 0584a0fc6e53
+[build-push : build-and-push] Successfully tagged ghcr.io/cuacaniuthung/accounts:1
+[build-push : build-and-push] 0584a0fc6e538f55c02bfed142788b6e0b6f5124a8b6fb2263ab899df06135f2
+[build-push : build-and-push] Getting image source signatures
+[build-push : build-and-push] Copying blob sha256:5b11032656790007429937b1b817bd11c005fbae30d9dc7733e7fadbe47c8f92
+[build-push : build-and-push] Copying blob sha256:9b17f41d5361f4a1dc4c4715a791240fe0f4f876412b63c8190e86eb50b2a57f
+[build-push : build-and-push] Copying blob sha256:b6acbce72696d172637ac57a33944636932e891e6893a5e57b39112403c611a9
+[build-push : build-and-push] Copying blob sha256:73d1522365e9043532eca237c2fb0a75517baf98522504b948000c2766400eb5
+[build-push : build-and-push] Copying blob sha256:457314a949a5d884fa2e812da4471eae05455cec6119a15dce8b2bfe2e44b451
+[build-push : build-and-push] Copying config sha256:0584a0fc6e538f55c02bfed142788b6e0b6f5124a8b6fb2263ab899df06135f2
+[build-push : build-and-push] Writing manifest to image destination
+
+[deploy : deploy] deployment.apps/accounts unchanged
+[deploy : deploy] service/accounts unchanged
+[deploy : deploy] deployment "accounts" successfully rolled out
+
