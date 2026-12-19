@@ -1,10 +1,14 @@
-apiVersion: tekton.dev/v1beta1
+apiVersion: tekton.dev/v1
 kind: PipelineRun
 metadata:
-  name: cd-pipeline-run-1
+  name: cd-pipeline-run-2
 spec:
   pipelineRef:
     name: cd-pipeline
+  taskRunTemplate:
+    serviceAccountName: tekton-deployer
+  timeouts:
+    pipeline: 30m
   workspaces:
     - name: pipeline-workspace
       volumeClaimTemplate:
@@ -14,10 +18,13 @@ spec:
           resources:
             requests:
               storage: 1Gi
+    - name: dockerconfig
+      secret:
+        secretName: ghcr-secret
   params:
     - name: repo-url
       value: https://github.com/cuacaniuthung/devops-capstone-project.git
     - name: branch
       value: main
-    - name: build-image
-      value: image-registry.openshift-image-registry.svc:5000/$SN_ICR_NAMESPACE/accounts:1
+    - name: image
+      value: ghcr.io/cuacaniuthung/accounts:1
