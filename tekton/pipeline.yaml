@@ -1,30 +1,31 @@
-apiVersion: tekton.dev/v1beta1
+apiVersion: tekton.dev/v1
 kind: Pipeline
 metadata:
   name: cd-pipeline
 spec:
-  workspaces:
-    - name: pipeline-workspace
   params:
     - name: repo-url
       type: string
     - name: branch
-      default: main
-    - name: build-image
       type: string
+      default: main
+    - name: image
+      type: string
+  workspaces:
+    - name: pipeline-workspace
+    - name: dockerconfig
   tasks:
     - name: clone
       taskRef:
-        name: git-clone
-        kind: ClusterTask
-      workspaces:
-        - name: output
-          workspace: pipeline-workspace
+        name: clone
       params:
-        - name: url
+        - name: repo-url
           value: $(params.repo-url)
         - name: revision
           value: $(params.branch)
+      workspaces:
+        - name: source
+          workspace: pipeline-workspace
 
     - name: lint
       taskRef:
@@ -44,27 +45,28 @@ spec:
         - name: source
           workspace: pipeline-workspace
 
-    - name: build
+    - name: build-push
       taskRef:
-        name: buildah
-        kind: ClusterTask
+        name: build-push
       runAfter:
         - tests
+      params:
+        - name: image
+          value: $(params.image)
       workspaces:
         - name: source
           workspace: pipeline-workspace
-      params:
-        - name: IMAGE
-          value: $(params.build-image)
+        - name: dockerconfig
+          workspace: dockerconfig
 
     - name: deploy
       taskRef:
         name: deploy-image
       runAfter:
-        - build
+        - build-push
+      params:
+        - name: image
+          value: $(params.image)
       workspaces:
         - name: source
           workspace: pipeline-workspace
-      params:
-        - name: image-name
-          value: $(params.build-image)

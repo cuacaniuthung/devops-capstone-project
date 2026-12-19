@@ -1,62 +1,116 @@
-apiVersion: tekton.dev/v1beta1
+apiVersion: tekton.dev/v1
+kind: Task
+metadata:
+  name: clone
+spec:
+  params:
+    - name: repo-url
+      type: string
+    - name: revision
+      type: string
+      default: main
+  workspaces:
+    - name: source
+  steps:
+    - name: git-clone
+      image: alpine/git:v2.47.2
+      script: |
+        #!/bin/sh
+        set -eu
+        git clone --depth 1 --branch "$(params.revision)" \
+          "$(params.repo-url)" "$(workspaces.source.path)"
+---
+apiVersion: tekton.dev/v1
 kind: Task
 metadata:
   name: flake8
 spec:
   workspaces:
     - name: source
-  params:
-    - name: image
-      default: python:3.12-slim
   steps:
     - name: lint
-      image: $(params.image)
+      image: python:3.12-slim
       workingDir: $(workspaces.source.path)
       script: |
         #!/bin/sh
-        set -e
+        set -eu
         pip install --no-cache-dir flake8
         flake8 service tests --count --max-complexity=10 --max-line-length=127 --statistics
 ---
-apiVersion: tekton.dev/v1beta1
+apiVersion: tekton.dev/v1
 kind: Task
 metadata:
   name: nose
 spec:
   workspaces:
     - name: source
-  params:
-    - name: image
-      default: python:3.12-slim
   steps:
     - name: test
-      image: $(params.image)
+      image: python:3.12-slim
       workingDir: $(workspaces.source.path)
       script: |
         #!/bin/sh
-        set -e
+        set -eu
         pip install --no-cache-dir -r requirements.txt
         nosetests tests/test_models.py tests/test_routes.py
 ---
-apiVersion: tekton.dev/v1beta1
+apiVersion: tekton.dev/v1
+kind: Task
+metadata:
+  name: build-push
+spec:
+  params:
+    - name: image
+      type: string
+  workspaces:
+    - name: source
+    - name: dockerconfig
+  steps:
+    - name: build-and-push
+      image: quay.io/buildah/stable:latest
+      securityContext:
+        privileged: true
+      workingDir: $(workspaces.source.path)
+      env:
+        - name: STORAGE_DRIVER
+          value: vfs
+        - name: BUILDAH_ISOLATION
+          value: chroot
+      script: |
+        #!/bin/sh
+        set -eu
+
+        buildah bud \
+          --storage-driver=vfs \
+          --isolation=chroot \
+          --format=docker \
+          -t "$(params.image)" .
+
+        buildah push \
+          --authfile="$(workspaces.dockerconfig.path)/.dockerconfigjson" \
+          "$(params.image)" \
+          "docker://$(params.image)"
+---
+apiVersion: tekton.dev/v1
 kind: Task
 metadata:
   name: deploy-image
 spec:
+  params:
+    - name: image
+      type: string
   workspaces:
     - name: source
-  params:
-    - name: image-name
-      type: string
-    - name: manifest-dir
-      default: deploy
   steps:
     - name: deploy
       image: bitnami/kubectl:latest
       workingDir: $(workspaces.source.path)
       script: |
         #!/bin/sh
-        set -e
-        sed -i "s|image: .*|image: $(params.image-name)|g" $(params.manifest-dir)/deployment.yaml
-        kubectl apply -f $(params.manifest-dir)/
-        kubectl rollout status deployment/accounts --timeout=120s
+        set -eu
+
+        kubectl apply -f deploy/
+        kubectl set image deployment/accounts \
+          accounts="$(params.image)"
+
+        kubectl rollout status deployment/accounts --timeout=180s
